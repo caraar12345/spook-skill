@@ -1,0 +1,12 @@
+{
+  "name": "spook",
+  "description": "Design, review and troubleshoot Home Assistant configurations with Spook's guides, offline or connected.",
+  "author": {
+    "name": "Franck Nijhof",
+    "url": "https://frenck.dev"
+  },
+  "homepage": "https://spook.boo",
+  "repository": "https://github.com/frenck/spook",
+  "license": "MIT",
+  "keywords": ["home-assistant", "spook", "repairs", "automations", "mcp"]
+}

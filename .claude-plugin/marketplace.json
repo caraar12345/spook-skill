@@ -1,0 +1,15 @@
+{
+  "name": "spook",
+  "description": "Design, review and troubleshoot Home Assistant configurations with Spook's guides, offline or connected.",
+  "owner": {
+    "name": "Franck Nijhof",
+    "url": "https://frenck.dev"
+  },
+  "plugins": [
+    {
+      "name": "spook",
+      "source": "./plugins/spook",
+      "description": "Design, review and troubleshoot Home Assistant configurations with Spook's guides, offline or connected."
+    }
+  ]
+}
