@@ -118,4 +118,3 @@ Decide first what kind of automation this is. An idempotent automation keeps som
 - [kiosk-mode](card-kiosk_mode.md): kiosk-mode v16: hide the header, the sidebar and parts of dialogs, per dashboard, from the root of its config. Not a card. Also called: kiosk mode, kiosk_mode, hide header, hide sidebar, wall tablet mode.
 - [browser_mod](card-browser_mod.md): browser_mod v3, an integration: every browser a device, pop-ups from automations, popup-card, and browser IDs. Also called: browser mod, browser_mod, popup card, browser_mod popup.
 - [UI Lovelace Minimalist](card-ui_lovelace_minimalist.md): UI Lovelace Minimalist, an integration of button-card templates for a YAML dashboard. Looking for maintainers. Also called: ui lovelace minimalist, ULM, minimalist, minimalist dashboard.
-stale
